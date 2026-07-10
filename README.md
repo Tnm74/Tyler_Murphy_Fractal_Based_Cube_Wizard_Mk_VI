@@ -12,8 +12,24 @@
 --------------------------------------------------------------------------------------------
 ### FRACTAL BASED CUBE WIZARD MK VI:
 - Creates a randomized grid of 25x25 cubes with a random height value assigned to each.
-
-
+### CREATE CUBE:
+- Creates a cube.
+### CREATE CYLINDER:
+- Creates a cylinder.
+### CALCULATOR:
+- Opens the calculator.
+### SUPER SECRET BUTTON:
+- [REDACTED]
+### HELLO THERE:
+- Hello There.
+### YOUR BUTTON HERE 1:
+- Creates cube, but this is meant to be changed.
+### YOUR BUTTON HERE 2:
+- Creates cube, but this is meant to be changed.
+### YOUR BUTTON HERE 3:
+- Creates cube, but this is meant to be changed.
+### CRASH:
+- Crashes Maya.
 
 
 
