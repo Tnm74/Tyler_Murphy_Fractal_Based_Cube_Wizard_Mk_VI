@@ -1,19 +1,18 @@
 # Fractal_Based_Cube_Wizard_Mk_VI
 
-
+--------------------------------------------------------------------------------------------
 ## How to use
+--------------------------------------------------------------------------------------------
 - Input the "FRACTAL_BASED_CUBE_WIZARD_MK_VI" .py module into Maya's command console.
-
 - Click EXECUTE ALL.
-
 - The GUI will oepn as a result.
-
 - Several buttons are featured.
-
-
-
-
+--------------------------------------------------------------------------------------------
 ## Features
+--------------------------------------------------------------------------------------------
+### FRACTAL BASED CUBE WIZARD MK VI:
+- Creates a randomized grid of 25x25 cubes with a random height value assigned to each.
+
 
 
 
